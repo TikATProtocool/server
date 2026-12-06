@@ -12,7 +12,7 @@ A free, opensource 'handle' username for TikTok
 
 ----
 
-### Here are the regions if depends:
+### Here are the regions if depends (and status when its either down or up):
 
 🇦🇹`at` (Down) [New]
 
