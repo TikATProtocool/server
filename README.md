@@ -1,5 +1,8 @@
 # ‼️THE SERVER IS DOWN RIGHT NOW DUE TO UPDATES‼️
+
 # ‼️PLEASE WAIT UNTIL WE FIXED THE SERVER COMPLETELY AND THIS WILL AFFECT REGIONS HANDLES AND NOT WORLD WIND WEB HANDLES‼️
+
+# ℹ️Some servers is back up, the rest is still down.
 
 ### Welcome to TikATProtocool
 
@@ -9,29 +12,29 @@ A free, opensource 'handle' username for TikTok
 
 ### Here are the regions if depends:
 
-🇨🇦`ca`
+🇨🇦`ca` (Down)
 
-🇨🇳`cn`
+🇨🇳`cn` (Down)
 
-🇨🇿`cz`
+🇨🇿`cz` (Up)
 
-🇩🇰`dk`
+🇩🇰`dk` (Up)
 
-🇮🇷`ir`
+🇮🇷`ir` (Down)
 
-🇯🇵`jp`
+🇯🇵`jp` (Down)
 
-🇳🇱`nl`
+🇳🇱`nl` (Up)
 
-🇵🇱`pl`
+🇵🇱`pl` (Up)
 
-🇸🇪`se`
+🇸🇪`se` (Down)
 
-🇹🇷`tr`
+🇹🇷`tr` (Down)
 
-🇬🇧`uk`
+🇬🇧`uk` (Down)
 
-🇺🇸`us`
+🇺🇸`us` (Down)
 
 ----
 
