@@ -14,6 +14,8 @@ A free, opensource 'handle' username for TikTok
 
 ### Here are the regions if depends:
 
+🇦🇹`at` (Down) [New]
+
 🇨🇦`ca` (Down)
 
 🇨🇳`cn` (Down)
@@ -22,7 +24,11 @@ A free, opensource 'handle' username for TikTok
 
 🇩🇰`dk` (Up)
 
+🇩🇪`de` (Down) [New]
+
 🇮🇷`ir` (Down)
+
+🇮🇳`in` (Down) [New]
 
 🇯🇵`jp` (Down)
 
@@ -33,6 +39,8 @@ A free, opensource 'handle' username for TikTok
 🇸🇪`se` (Down)
 
 🇹🇷`tr` (Down)
+
+🇺🇦`ua` (Down) [New]
 
 🇬🇧`uk` (Down)
 
