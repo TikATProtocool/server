@@ -2,6 +2,8 @@
 
 # ‼️PLEASE WAIT UNTIL WE FIXED THE SERVER COMPLETELY AND THIS WILL AFFECT REGIONS HANDLES AND NOT WORLD WIND WEB HANDLES‼️
 
+# ‼️Time went down: 10 hours‼️
+
 # ℹ️Some servers is back up, the rest is still down.
 
 ### Welcome to TikATProtocool
