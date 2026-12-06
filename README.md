@@ -1,10 +1,6 @@
-# ‼️THE SERVER IS DOWN RIGHT NOW DUE TO UPDATES‼️
+# ✅ At 14:12 (UTC 1+), all server is now back on and updated!
 
-# ‼️PLEASE WAIT UNTIL WE FIXED THE SERVER COMPLETELY AND THIS WILL AFFECT REGIONS HANDLES AND NOT WORLD WIND WEB HANDLES‼️
-
-# ‼️Time went down: 10+ hours‼️
-
-# ℹ️Some servers is back up, the rest is still down.
+# ✅ New regions has been added
 
 ### Welcome to TikATProtocool
 
@@ -14,37 +10,37 @@ A free, opensource 'handle' username for TikTok
 
 ### Here are the regions if depends (and status when its either down or up):
 
-🇦🇹`at` (Down) [New]
+🇦🇹`at` (✅Up) [New]
 
-🇨🇦`ca` (Down)
+🇨🇦`ca` (✅Up)
 
-🇨🇳`cn` (Down)
+🇨🇳`cn` (✅Up)
 
-🇨🇿`cz` (Up)
+🇨🇿`cz` (✅Up)
 
-🇩🇰`dk` (Up)
+🇩🇰`dk` (✅Up)
 
-🇩🇪`de` (Down) [New]
+🇩🇪`de` (✅Up) [New]
 
-🇮🇷`ir` (Down)
+🇮🇷`ir` (✅Up)
 
-🇮🇳`in` (Down) [New]
+🇮🇳`in` (✅Up) [New]
 
-🇯🇵`jp` (Down)
+🇯🇵`jp` (✅Up)
 
-🇳🇱`nl` (Up)
+🇳🇱`nl` (✅Up)
 
-🇵🇱`pl` (Up)
+🇵🇱`pl` (✅Up)
 
-🇸🇪`se` (Down)
+🇸🇪`se` (✅Up)
 
-🇹🇷`tr` (Down)
+🇹🇷`tr` (✅Up)
 
-🇺🇦`ua` (Down) [New]
+🇺🇦`ua` (✅Up) [New]
 
-🇬🇧`uk` (Down)
+🇬🇧`uk` (✅Up)
 
-🇺🇸`us` (Down)
+🇺🇸`us` (✅Up)
 
 ----
 
