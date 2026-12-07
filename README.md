@@ -1,7 +1,3 @@
-# ✅ At 14:12 (UTC 1+), all server is now back on and updated!
-
-# ✅ New regions has been added
-
 ### Welcome to TikATProtocool
 
 A free, opensource 'handle' username for TikTok
@@ -20,11 +16,11 @@ A free, opensource 'handle' username for TikTok
 
 🇩🇰`dk` (✅Up)
 
-🇩🇪`de` (✅Up) [New]
+🇩🇪`de` (✅Up)
 
 🇮🇷`ir` (✅Up)
 
-🇮🇳`in` (✅Up) [New]
+🇮🇳`in` (✅Up)
 
 🇯🇵`jp` (✅Up)
 
@@ -36,7 +32,7 @@ A free, opensource 'handle' username for TikTok
 
 🇹🇷`tr` (✅Up)
 
-🇺🇦`ua` (✅Up) [New]
+🇺🇦`ua` (✅Up)
 
 🇬🇧`uk` (✅Up)
 
