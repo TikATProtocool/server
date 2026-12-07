@@ -89,7 +89,7 @@ Open TikTok, Go to profile and edit the username.
 
 ----
 
-ℹ️If you prefer not to put either put `.YOURREGION`, `eu` or `www` on your username:
+ℹ️If you prefer not to put either put `.YOURREGION`, `.eu` or `.www` on your username:
 
 ✅YOURUSERNAME`.tikatprotocool`
 
