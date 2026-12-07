@@ -54,9 +54,9 @@ A free, opensource 'handle' username for TikTok
 
 ### Here are the non-regions if depends (and status when its either down or up):
 
-🇪🇺`eu` (✅Up) [Other]
+🇪🇺`eu` (✅Up)
 
-🌐`www` (✅Up) [Other]
+🌐`www` (✅Up)
 
 ----
 
