@@ -56,6 +56,8 @@ A free, opensource 'handle' username for TikTok
 
 ### Set it up:
 
+Open TikTok, Go to profile and edit the username.
+
 ℹ️The handles will look like these:
 
 ✅YOURUSERNAME`.tikatprotocool.YOURREGION`
