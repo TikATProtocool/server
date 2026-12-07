@@ -6,7 +6,7 @@ A free, opensource 'handle' username for TikTok
 
 ### Here are the regions if depends (and status when its either down or up):
 
-🇦🇹`at` (✅Up) [New]
+🇦🇹`at` (✅Up)
 
 🇨🇦`ca` (✅Up)
 
