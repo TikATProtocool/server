@@ -12,11 +12,15 @@ A free, opensource 'handle' username for TikTok
 
 🇨🇳`cn` (✅Up)
 
+🇨🇭`ch` (❔Unconfirmed) [New]
+
 🇨🇿`cz` (✅Up)
 
 🇩🇰`dk` (✅Up)
 
 🇩🇪`de` (✅Up)
+
+🇫🇮`fl` (❔Unconfirmed) [New]
 
 🇮🇷`ir` (✅Up)
 
@@ -25,6 +29,8 @@ A free, opensource 'handle' username for TikTok
 🇯🇵`jp` (✅Up)
 
 🇳🇱`nl` (✅Up)
+
+🇳🇴`no` (❔Unconfirmed) [New]
 
 🇵🇱`pl` (✅Up)
 
@@ -40,6 +46,10 @@ A free, opensource 'handle' username for TikTok
 
 🇺🇸`us` (✅Up)
 
+🇪🇺`eu` (❔Unconfirmed) [New] [Other]
+
+🌐`www` (✅Up) [Other]
+
 ----
 
 ### Set it up:
@@ -53,8 +63,6 @@ A free, opensource 'handle' username for TikTok
 ----
 
 ℹ️For non-avaliable regions, try World-Wind Web (WWW) instend:
-
-🌐`www`
 
 ℹ️The handles will look like these:
 
