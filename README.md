@@ -89,12 +89,8 @@ Open TikTok, Go to profile and edit the username.
 
 ----
 
-ℹ️If you prefer not to put either put `.YOURREGION` or `.www` on your username:
+ℹ️If you prefer not to put either put `.YOURREGION`, `eu` or `www` on your username:
 
 ✅YOURUSERNAME`.tikatprotocool`
 
 ✅YOURUSERNAME`.tikatp`
-
-ℹ️Short handle is recommended for high usernames
-
-ℹ️High handle is recommended for short usernames (or even 1c/1l, 2c/2l, 3c/3l and 4c/4l usernames)
