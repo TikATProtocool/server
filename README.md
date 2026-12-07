@@ -74,11 +74,18 @@ Open TikTok, Go to profile and edit the username.
 
 ℹ️For non-avaliable regions, try World-Wind Web (WWW) instend:
 
-ℹ️The handles will look like these:
-
 ✅YOURUSERNAME`.tikatprotocool.www`
 
 ✅YOURUSERNAME`.tikatp.www`
+
+----
+
+ℹ️For Europen user:
+
+✅YOURUSERNAME`.tikatprotocool.eu`
+
+✅YOURUSERNAME`.tikatp.eu`
+
 
 ----
 
