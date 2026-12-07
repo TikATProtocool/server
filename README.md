@@ -20,7 +20,7 @@ A free, opensource 'handle' username for TikTok
 
 🇩🇪`de` (✅Up)
 
-🇫🇮`fl` (❌Down on launch) [New]
+🇫🇮`fl` (✅Up on launch) [New]
 
 🇮🇷`ir` (✅Up)
 
@@ -46,7 +46,7 @@ A free, opensource 'handle' username for TikTok
 
 🇺🇸`us` (✅Up)
 
-🇪🇺`eu` (❌Down on launch) [New] [Other]
+🇪🇺`eu` (✅Up on launch) [New] [Other]
 
 🌐`www` (✅Up) [Other]
 
