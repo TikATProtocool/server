@@ -34,7 +34,7 @@ A free, opensource 'handle' username for TikTok
 
 🇳🇴`no` (✅Up on launch) [New]
 
-🇵🇱`pl` (✅Up)
+🇵🇱`pl` (✅Up) [First]
 
 🇵🇰`pk` (✅Up on launch) [New]
 
