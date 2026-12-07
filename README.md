@@ -28,6 +28,8 @@ A free, opensource 'handle' username for TikTok
 
 🇵🇱`pl` (✅Up)
 
+🇵🇰`pk` (❔Unconfirmed) [New]
+
 🇸🇪`se` (✅Up)
 
 🇹🇷`tr` (✅Up)
