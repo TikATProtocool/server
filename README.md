@@ -12,7 +12,7 @@ A free, opensource 'handle' username for TikTok
 
 🇨🇳`cn` (✅Up)
 
-🇨🇭`ch` (✅Up on launch) [New]
+🇨🇭`ch` (✅Up)
 
 🇨🇿`cz` (✅Up)
 
@@ -20,7 +20,7 @@ A free, opensource 'handle' username for TikTok
 
 🇩🇪`de` (✅Up)
 
-🇫🇮`fl` (✅Up on launch) [New]
+🇫🇮`fl` (✅Up)
 
 🇮🇷`ir` (✅Up)
 
@@ -28,17 +28,17 @@ A free, opensource 'handle' username for TikTok
 
 🇯🇵`jp` (✅Up)
 
-🇰🇷`kr` (✅Up on launch) [New]
+🇰🇷`kr` (✅Up)
 
 🇳🇱`nl` (✅Up)
 
-🇳🇴`no` (✅Up on launch) [New]
+🇳🇴`no` (✅Up)
 
 🇵🇱`pl` (✅Up) [First]
 
-🇵🇰`pk` (✅Up on launch) [New]
+🇵🇰`pk` (✅Up)
 
-🇷🇺`ru` (✅Up on launch) [New]
+🇷🇺`ru` (✅Up)
 
 🇸🇪`se` (✅Up)
 
@@ -54,7 +54,7 @@ A free, opensource 'handle' username for TikTok
 
 ### Here are the non-regions if depends (and status when its either down or up):
 
-🇪🇺`eu` (✅Up on launch) [New] [Other]
+🇪🇺`eu` (✅Up) [Other]
 
 🌐`www` (✅Up) [Other]
 
