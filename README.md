@@ -50,6 +50,10 @@ A free, opensource 'handle' username for TikTok
 
 🇺🇸`us` (✅Up)
 
+----
+
+### Here are the non-regions if depends (and status when its either down or up):
+
 🇪🇺`eu` (✅Up on launch) [New] [Other]
 
 🌐`www` (✅Up) [Other]
