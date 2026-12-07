@@ -28,6 +28,8 @@ A free, opensource 'handle' username for TikTok
 
 🇯🇵`jp` (✅Up)
 
+🇰🇷`kr` (✅Up on launch) [New]
+
 🇳🇱`nl` (✅Up)
 
 🇳🇴`no` (✅Up on launch) [New]
