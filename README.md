@@ -12,7 +12,7 @@ A free, opensource 'handle' username for TikTok
 
 🇨🇳`cn` (✅Up)
 
-🇨🇭`ch` (❔Unconfirmed) [New]
+🇨🇭`ch` (✅Up on launch) [New]
 
 🇨🇿`cz` (✅Up)
 
@@ -20,7 +20,7 @@ A free, opensource 'handle' username for TikTok
 
 🇩🇪`de` (✅Up)
 
-🇫🇮`fl` (❔Unconfirmed) [New]
+🇫🇮`fl` (❌Down on launch) [New]
 
 🇮🇷`ir` (✅Up)
 
@@ -30,11 +30,11 @@ A free, opensource 'handle' username for TikTok
 
 🇳🇱`nl` (✅Up)
 
-🇳🇴`no` (❔Unconfirmed) [New]
+🇳🇴`no` (✅Up on launch) [New]
 
 🇵🇱`pl` (✅Up)
 
-🇵🇰`pk` (❔Unconfirmed) [New]
+🇵🇰`pk` (✅Up on launch) [New]
 
 🇸🇪`se` (✅Up)
 
@@ -46,7 +46,7 @@ A free, opensource 'handle' username for TikTok
 
 🇺🇸`us` (✅Up)
 
-🇪🇺`eu` (❔Unconfirmed) [New] [Other]
+🇪🇺`eu` (❌Down on launch) [New] [Other]
 
 🌐`www` (✅Up) [Other]
 
