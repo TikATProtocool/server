@@ -38,7 +38,7 @@ A free, opensource 'handle' username for TikTok
 
 🇵🇰`pk` (✅Up on launch) [New]
 
-🇷🇺`ru` (❔Unconfirmed) [New]
+🇷🇺`ru` (✅Up on launch) [New]
 
 🇸🇪`se` (✅Up)
 
