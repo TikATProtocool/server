@@ -80,7 +80,7 @@ Open TikTok, Go to profile and edit the username.
 
 ----
 
-ℹ️For Europen user:
+ℹ️For Europen users:
 
 ✅YOURUSERNAME`.tikatprotocool.eu`
 
