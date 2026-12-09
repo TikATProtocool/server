@@ -22,9 +22,9 @@ A free, opensource 'handle' username for TikTok
 
 🇫🇮[`fl`](https://tikatprotocool.github.io/server/fl) (✅Up)
 
-🇮🇷[`ir`](https://tikatprotocool.github.io/server/ir) (✅Up)
-
 🇮🇳[`in`](https://tikatprotocool.github.io/server/in) (✅Up)
+
+🇮🇷[`ir`](https://tikatprotocool.github.io/server/ir) (✅Up)
 
 🇯🇵[`jp`](https://tikatprotocool.github.io/server/jp) (✅Up)
 
