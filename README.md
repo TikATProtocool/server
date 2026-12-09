@@ -56,7 +56,7 @@ A free, opensource 'handle' username for TikTok
 
 🇪🇺`eu` (✅Up)
 
-🌐`www` (✅Up)
+🌐`www` (❌Down)
 
 ----
 
@@ -66,31 +66,31 @@ Open TikTok, Go to profile and edit the username.
 
 ℹ️The handles will look like these:
 
-✅YOURUSERNAME`.tikatprotocool.YOURREGION`
+`✅YOURUSERNAME.tikatprotocool.YOURREGION`
 
-✅YOURUSERNAME`.tikatp.YOURREGION`
+`✅YOURUSERNAME.tikatp.YOURREGION`
 
 ----
 
 ℹ️For non-avaliable regions, try World-Wind Web (WWW) instend:
 
-✅YOURUSERNAME`.tikatprotocool.www`
+`✅YOURUSERNAME.tikatprotocool.www`
 
-✅YOURUSERNAME`.tikatp.www`
+`✅YOURUSERNAME`.tikatp.www`
 
 ----
 
 ℹ️For Europen users:
 
-✅YOURUSERNAME`.tikatprotocool.eu`
+`✅YOURUSERNAME.tikatprotocool.eu`
 
-✅YOURUSERNAME`.tikatp.eu`
+`✅YOURUSERNAME.tikatp.eu`
 
 
 ----
 
 ℹ️If you prefer not to put either put `.YOURREGION`, `.eu` or `.www` on your username:
 
-✅YOURUSERNAME`.tikatprotocool`
+`✅YOURUSERNAME.tikatprotocool`
 
-✅YOURUSERNAME`.tikatp`
+`✅YOURUSERNAME.tikatp`
