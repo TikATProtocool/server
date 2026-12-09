@@ -6,55 +6,55 @@ A free, opensource 'handle' username for TikTok
 
 ### Here are the regions if depends (and status when its either down or up):
 
-🇦🇹`at` (✅Up)
+[`🇦🇹at`](https://tikatprotocool.github.io/server/at) (✅Up)
 
-🇨🇦`ca` (✅Up)
+[`🇨🇦ca`](https://tikatprotocool.github.io/server/ca) (✅Up)
 
-🇨🇳`cn` (✅Up)
+[`🇨🇳cn`](https://tikatprotocool.github.io/server/cn) (✅Up)
 
-🇨🇭`ch` (✅Up)
+[🇨🇭`ch`](https://tikatprotocool.github.io/server/ch) (✅Up)
 
-🇨🇿`cz` (✅Up)
+[🇨🇿`cz`](https://tikatprotocool.github.io/server/cz) (✅Up)
 
-🇩🇰`dk` (✅Up)
+[🇩🇰`dk`](https://tikatprotocool.github.io/server/dk) (✅Up)
 
-🇩🇪`de` (✅Up)
+[🇩🇪`de`](https://tikatprotocool.github.io/server/de) (✅Up)
 
-🇫🇮`fl` (✅Up)
+[🇫🇮`fl`](https://tikatprotocool.github.io/server/fl) (✅Up)
 
-🇮🇷`ir` (✅Up)
+[🇮🇷`ir`](https://tikatprotocool.github.io/server/ir) (✅Up)
 
-🇮🇳`in` (✅Up)
+[🇮🇳`in`](https://tikatprotocool.github.io/server/in) (✅Up)
 
-🇯🇵`jp` (✅Up)
+[🇯🇵`jp`](https://tikatprotocool.github.io/server/jp) (✅Up)
 
-🇰🇷`kr` (✅Up)
+[🇰🇷`kr`](https://tikatprotocool.github.io/server/kr) (✅Up)
 
-🇳🇱`nl` (✅Up)
+[🇳🇱`nl`](https://tikatprotocool.github.io/server/nl) (✅Up)
 
-🇳🇴`no` (✅Up)
+[🇳🇴`no`](https://tikatprotocool.github.io/server/no) (✅Up)
 
-🇵🇱`pl` (✅Up) [First]
+[🇵🇱`pl`](https://tikatprotocool.github.io/server/pl) (✅Up) [First]
 
-🇵🇰`pk` (✅Up)
+[🇵🇰`pk`](https://tikatprotocool.github.io/server/pk) (✅Up)
 
-🇷🇺`ru` (✅Up)
+[🇷🇺`ru`](https://tikatprotocool.github.io/server/ru) (✅Up)
 
-🇸🇪`se` (✅Up)
+[🇸🇪`se`](https://tikatprotocool.github.io/server/se) (✅Up)
 
-🇹🇷`tr` (✅Up)
+[🇹🇷`tr`](https://tikatprotocool.github.io/server/tr) (✅Up)
 
-🇺🇦`ua` (✅Up)
+[🇺🇦`ua`](https://tikatprotocool.github.io/server/ua) (✅Up)
 
-🇬🇧`uk` (✅Up)
+[🇬🇧`uk`](https://tikatprotocool.github.io/server/uk) (✅Up)
 
-🇺🇸`us` (✅Up)
+[🇺🇸`us`](https://tikatprotocool.github.io/server/us) (✅Up)
 
 ----
 
 ### Here are the non-regions if depends (and status when its either down or up):
 
-🇪🇺`eu` (✅Up)
+[🇪🇺`eu`](https://tikatprotocool.github.io/server/eu) (✅Up)
 
 🌐`www` (❌Down)
 
